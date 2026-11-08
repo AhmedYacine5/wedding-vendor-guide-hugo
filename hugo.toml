@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Wedding Vendor Check"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Fake vendors copy portfolios. Check before you pay a deposit."
